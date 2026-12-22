@@ -1,19 +1,20 @@
 <!-- 
-![Scott Jing](/img/website/scott-20260205.jpeg){:height="30%" width="30%"} -->
+![Scott Jing](/img/website/scott.jpg){:height="30%" width="30%"} -->
 
-<table class="about-profile" style="border: none !important">
+<table style="border: none !important">
 <tbody>
-<tr class="about-profile__row" style="border: none; vertical-align: middle">
-<td class="about-profile__photo-cell" width="28%" valign="middle" align="center" style="border: none !important; vertical-align: middle !important; text-align: center">
-<div class="about-profile__photo-wrap">
-<img class="about-profile__photo" src='/img/website/scott-20260205.jpeg' alt="Taotao Scott Jing"/>
+<tr style="border: none">
+<td width="20%" style="border: none !important">
+<div>
+<br>
+<img src='/img/website/scott.jpg' style="max-width:100%; margin-top:20%"/>
 </div>
 </td>
-<td class="about-profile__bio-cell" width="72%" valign="middle" style="border: none !important; vertical-align: middle !important">
+<td width="80%" style="border: none !important">
 <h2 href='scottjingtt.github.io'>Taotao(Scott) Jing, Ph.D.</h2>
 <h4>
-AI/ML Researcher, Senior <br>
-Multimodal Foundation Models, Agentic AI on Edge, Efficient Embodied AI <br>
+Computer Vision Engineer, Senior <br>
+Multimedia R&D, Qualcomm Inc. <br>
 </h4>
 <p>
 San Diego, CA 92121, USA
@@ -42,12 +43,12 @@ Email (personal): scottjingtt [AT] gmail [DOT] com
 </table>
 
 ### Biography
-I am a Senior AI/ML Researcher at Qualcomm Inc., focusing on **Multimodal Foundation Models, Agentic AI on Edge, and Efficient Embodied AI**. I obtained my Ph.D. in Computer Science from [Tulane University, USA](https://sse.tulane.edu/cs), under the guidance of [Prof. Zhengming Allan Ding](http://www.cs.tulane.edu/~zding1/). My research expertise lies in **Computer Vision, Transfer Learning, and Interpretable AI**, encompassing diverse areas such as *Image Classification, Domain Adaptation, and Interpretable Autonomous Vehicle* tasks. Prior to my doctoral studies, I earned my Master's degree in Computer System Engineering from Northeastern University, USA, where I had the privilege of collaborating with [Professor Yun Raymond Fu](http://www1.ece.neu.edu/~yunfu/) at [SMILE Lab](https://web.northeastern.edu/smilelab/). I initiated my academic journey with a Bachelor's degree from [Xi'an Jiaotong University, China](http://en.xjtu.edu.cn). My academic endeavors have endowed me with a resilient groundwork in state-of-the-art technologies and advanced research methodologies in the field of computer science. My fervent commitment to research is centered around cultivating transparent and dependable AI systems, thereby effectively narrowing the divide between human capabilities and artificial intelligence.
+I am a Senior Computer Vision Engineer in the Multimedia R&D Team at Qualcomm Inc. I obtained my Ph.D. in Computer Science from [Tulane University, USA](https://sse.tulane.edu/cs), under the guidance of [Prof. Zhengming Allan Ding](http://www.cs.tulane.edu/~zding1/). My research expertise lies in **Computer Vision, Transfer Learning, and Interpretable AI**, encompassing diverse areas such as *Image Classification, Domain Adaptation, and Interpretable Autonomous Vehicle* tasks. Prior to my doctoral studies, I earned my Master's degree in Computer System Engineering from Northeastern University, USA, where I had the privilege of collaborating with [Professor Yun Raymond Fu](http://www1.ece.neu.edu/~yunfu/) at [SMILE Lab](https://web.northeastern.edu/smilelab/). I initiated my academic journey with a Bachelor's degree from [Xi'an Jiaotong University, China](http://en.xjtu.edu.cn). My academic endeavors have endowed me with a resilient groundwork in state-of-the-art technologies and advanced research methodologies in the field of computer science. My fervent commitment to research is centered around cultivating transparent and dependable AI systems, thereby effectively narrowing the divide between human capabilities and artificial intelligence.
 
 ---
 ### News 🔖
 - Oct. 2023: Our paper about panorama indoor room layout estimation is accepted by WACV 2024. 
-- Aug. 2023: Start a new position as **AI/ML Researcher, Senior** at *Qualcomm Inc.* 💻
+- Aug. 2023: Start a new position as **Senior Computer Vision Engineer** at *Qualcomm Inc.* 💻
 - July 2023: Successfully defended my Ph.D. dissertation. 🎉 🎓
 - June 2023: 🔥 We're thrilled to announce the release of the 🚶🚗Pedestrian Situated Intent Dataset ([PSI 2.0](https://github.com/PSI-Intention2022/PSI-Dataset)) and the upcoming 🏆 [IEEE ITSS Student Competition in Pedestrian and Driver Behavior Prediction](https://github.com/PSI-Intention2022/PSI-Competition) for automated driving! 🛎 🤖
 - Mar. 2023: Our paper about few-shot domain adaptation is accepted by **IEEE Transactions on Neural Networks and Learning Systems (TNNLS)**.
@@ -81,8 +82,8 @@ I am a Senior AI/ML Researcher at Qualcomm Inc., focusing on **Multimodal Founda
 <ul>
 <li>
 <a href="https://www.qualcomm.com">Qualcomm Technologies, Inc.</a>, San Diego, USA <br>
-Position: AI/ML Researcher, Senior &nbsp;&nbsp; (Aug. 2023 - Present) <br>
-Focus: Multimodal Foundation Models, Agentic AI on Edge, Efficient Embodied AI <br>
+Position: Computer Vision Engineer, Senior &nbsp;&nbsp; (Aug. 2023 - Present) <br>
+Group: Multimedia R&D <br>
 </li>
 </ul>
 </div>
@@ -98,7 +99,24 @@ Focus: Multimodal Foundation Models, Agentic AI on Edge, Efficient Embodied AI <
 
 ---
 ### Publications
-{% include publications.html mode="compact" %}
+**Journal Paper**
+- **Jing, Taotao**, Haifeng Xia, Jihun Hamm, and Zhengming Ding. "Marginalized Augmented Few-shot Domain Adaptation." *IEEE Transactions on Neural Networks and Learning Systems* (**TNNLS**), 2023. [[Paper]()][[Code]()]
+- Xia, Haifeng, **Taotao Jing**, and Zhengming Ding. "Generative Inference Network for Imbalanced Domain Generalization." *IEEE Transactions on Image Processing* (**TIP**), 2023. [[Paper](https://ieeexplore.ieee.org/abstract/document/10061463)][[Code]()]
+- Xia, Haifeng, **Taotao Jing**, and Zhengming Ding. "Maximum Structural Generation Discrepancy for Unsupervised Domain Adaptation." *IEEE Transactions on Pattern Analysis and Machine Intelligence* (**TPAMI**), 2022. [[Paper](https://ieeexplore.ieee.org/document/9772946)][[Code]()]
+- **Jing, Taotao**, Haifeng Xia, Jihun Hamm, and Zhengming Ding. "Augmented Multi-Modality Fusion for Generalized Zero-Shot Sketch-based Visual Retrieval." *IEEE Transactions on Image Processing* (**TIP**), 2022. [[Paper](https://ieeexplore.ieee.org/document/9775617)][[Code](https://github.com/scottjingtt/AMF_GZS_SBIR)]
+- **Jing, Taotao**, Bingrong Xu, and Zhengming Ding. "Towards Fair Knowledge Transfer for Imbalanced Domain Adaptation." *IEEE Transactions on Image Processing* (**TIP**), 2021. [[Paper](https://ieeexplore.ieee.org/document/9547057)][[Code](https://github.com/scottjingtt/TFKT)]
+
+**Conference Paper**
+- **Jing, Taotao**, Lichen Wang, Naji Khosravan, Zhiqiang Wan, Zachary Bessinger, Zhengming Ding, and Sing Bing Kang. "iBARLE: imBalance-Aware Room Layout Estimation" *In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision* (**WACV**), 2024. [[Paper](https://arxiv.org/pdf/2308.15050.pdf)][[Code]()]
+- **Jing, Taotao**, Haifeng Xia, Renran Tian, Haoran Ding, Xiao Luo, Joshua Domeyer, Rini Sherony, and Zhengming Ding. "InAction: Interpretable Action Decision Making for Autonomous Driving" *In Proceedings of the European Conference on Computer Vision* (**ECCV**), 2022. [[Paper(Comming soon)]()][[Code]()]
+- **Jing, Taotao**, Hongfu Liu, and Zhengming Ding. "Towards Novel Target Discovery Through Open-Set Domain Adaptation." *In Proceedings of the IEEE/CVF International Conference on Computer Vision* (**ICCV**) (**Oral**), 2021. [[Paper](https://openaccess.thecvf.com/content/ICCV2021/papers/Jing_Towards_Novel_Target_Discovery_Through_Open-Set_Domain_Adaptation_ICCV_2021_paper.pdf)][[Code](https://github.com/scottjingtt/SROSDA)]
+- Xia, Haifeng, **Taotao Jing**, and Zhengming Ding "Semi-supervised Domain Adaptation Retrieval via Discriminative Hashing Learning." *In Proceedings of the ACM International Conference on Multimedia* (**MM**) (**Oral**), 2021. [[Paper](https://www.crcv.ucf.edu/chenchen/DHLing_MM_2021.pdf)]
+- **Jing, Taotao**, and Zhengming Ding. "Adversarial Dual Distinct Classifiers for Unsupervised Domain Adaptation." *In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision* (**WACV**), 2021. [[Paper](https://arxiv.org/pdf/2008.11878.pdf)]
+- **Jing, Taotao**, Haifeng Xia, and Zhengming Ding, "Adaptively-Accumulated Knowledge Transfer for Partial Domain Adaptation," *In Proceedings of the ACM International Conference on Multimedia* (**MM**), 2020. [[Paper](https://dl.acm.org/doi/abs/10.1145/3394171.3413986)]
+- Wang, Lichen, Bin Sun, Joseph Robinson, **Taotao Jing**, and Yun Fu. “EV-Action: Electromyography-Vision Multi-Modal Action Dataset.” *In IEEE International Conference on Automatic Face and Gesture Recognition* (**FG**), 2020. &nbsp;[[Code](https://github.com/wanglichenxj/EV-Action-Electromyography-Vision-Multi-Modal-Action-Dataset)] [[Paper](https://github.com/wanglichenxj/EV-Action-Electromyography-Vision-Multi-Modal-Action-Dataset/blob/master/presentations/FG20_EVAction.pdf)]
+
+**Preprint**
+- Chen, Tina\*, **Taotao Jing**\*, Renran Tian, Yaobin Chen, Joshua Domeyer, Heishiro Toyoda, Rini Sherony, and Zhengming Ding. “PSI: A Pedestrian Behavior Dataset for Socially Intelligent Autonomous Car.” *Preprint* (Arxiv), 2022. &nbsp;[[Code](https://github.com/PSI-Intention2022/PSI-Intention)] [[Paper](https://arxiv.org/pdf/2112.02604.pdf)][[Homepage](http://situated-intent.net/pedestrian_dataset/)]
 
 ---
 ### Education
@@ -306,3 +324,4 @@ Research Assistant &nbsp;&nbsp; (Sep. 2015 - Jul. 2016) <br>
 - Conference on Neural Information Processing Systems (NeurIPS), 2022, New Orleans, USA
 
 ---
+
