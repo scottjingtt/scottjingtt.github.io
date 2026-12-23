@@ -27,8 +27,7 @@ linkedin_username:  taotaojing/
 # from 2016, 'pygments' is unsupported on GitHub Pages. Use 'rouge' for highlighting instead.
 highlighter: rouge
 permalink: pretty
-paginate: 10
-exclude: ["less","node_modules","Gruntfile.js","package.json","package-lock.json","README.md","README.zh.md"]
+exclude: ["less","node_modules","README.md","README.zh.md"]
 anchorjs: true                          # if you want to customize anchor. check out line:181 of `post.html`
 # If you have timezone issue (e.g. #68) in China, uncomment to use this:
 #timezone: CN  
@@ -59,18 +58,7 @@ kramdown:
 
 
 
-# Disqus settings
-disqus_username: 
-
-# Netease settings
-netease_comment: false
-
-
-
 # Analytics settings
-# Baidu Analytics 
-# ba_track_id: [your track id]
-
 # Google Analytics (Universal Analytics UA-* was retired in July 2023; switch to GA4 if needed)
 # ga_track_id: 'UA-153423132-1'
 ga_domain: scottjingtt.github.io
@@ -90,14 +78,8 @@ featured-condition-size: 1              # A tag will be featured if the size of 
 
 
 
-# Progressive Web Apps
+# Theme color
 chrome-tab-theme-color: "#000000"
-service-worker: true
-
-
-
-# MathJax rendering for layout:page (e.g. post preview)
-page-mathjax: false
 
 
 

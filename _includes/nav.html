@@ -23,15 +23,17 @@
                         <li>
                             <a href="{{ site.baseurl }}/">Home</a>
                         </li>
-                        {% for page in site.pages %}
-                        {% if page.title and page.hide-in-nav != true %}
                         <li>
-                            <a href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>
+                            <a href="{{ site.baseurl }}/research/">Research</a>
                         </li>
-                        {% endif %}
-                        {% endfor %}
+                        <li>
+                            <a href="{{ site.baseurl }}/posts/">Posts</a>
+                        </li>
+                        <li>
+                            <a href="{{ site.baseurl }}/archive/">Archive</a>
+                        </li>
                         <li class="search-icon">
-                            <a href="javascript:void(0)">
+                            <a href="javascript:void(0)" aria-label="Search">
                                 <i class="fa fa-search"></i>
                             </a>
                         </li>

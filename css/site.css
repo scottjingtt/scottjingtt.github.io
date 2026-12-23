@@ -1,0 +1,151 @@
+/* Site layout polish & responsive components (layered cleanly on top of Hux Blog) */
+
+.site-container {
+  max-width: 1140px;
+  width: 92%;
+}
+
+/* Profile header on Home / About */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 12px 0 24px;
+}
+
+.profile-header__photo {
+  flex: 0 0 190px;
+}
+
+.post-container .profile-header__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 6px;
+}
+
+.profile-header__info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.profile-header__info h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.profile-header__info h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.45;
+  color: #444;
+}
+
+.profile-header__info p {
+  margin: 0 0 8px;
+}
+
+.profile-header__links a {
+  white-space: nowrap;
+}
+
+/* Publications: compact list (Home / About) */
+.pub-compact-list {
+  padding-left: 1.25em;
+}
+
+.pub-compact-list li {
+  margin-bottom: 0.65em;
+}
+
+/* Publications: classic cards (Research page) */
+.paper-list {
+  margin-top: 0.5em;
+}
+
+.paper-card {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 1em;
+  padding: 1em;
+  border: 1px solid #ddd;
+  background: #eee;
+}
+
+.paper-card--no-image {
+  grid-template-columns: 1fr;
+}
+
+.post-container .paper-card__image {
+  display: block;
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+  margin: 0;
+  background: #fff;
+}
+
+.paper-card__title {
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+
+.paper-card__authors,
+.paper-card__venue,
+.paper-card__links {
+  margin-top: 3px;
+  line-height: 1.45;
+}
+
+.paper-card__links a,
+.pub-link-placeholder {
+  margin-right: 6px;
+}
+
+.pub-link-placeholder {
+  color: #888;
+}
+
+/* Subtle polish on inline About tables (Work Experience / Education / Research Experience) */
+.post-container table img {
+  max-width: 72px;
+  height: auto;
+  margin: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+  .site-container {
+    width: 100%;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .profile-header__photo {
+    flex: none;
+    width: min(220px, 65vw);
+  }
+
+  .paper-card {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 12px;
+  }
+
+  .post-container .paper-card__image {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+  }
+
+  .post-container table img {
+    max-width: 48px;
+  }
+}
