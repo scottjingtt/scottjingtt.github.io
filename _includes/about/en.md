@@ -43,28 +43,11 @@
     <span>Latest updates</span>
   </div>
   <ul class="news-list">
-    <li class="news-item"><span class="badge-accent">Oct 2023</span><span>Our paper about panorama indoor room layout estimation is accepted by <strong>WACV 2024</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Aug 2023</span><span>Started a new position as <strong>Senior Machine Learning Researcher</strong> at <em>Qualcomm Inc.</em></span></li>
-    <li class="news-item"><span class="badge-accent">Jul 2023</span><span>Successfully defended my Ph.D. dissertation.</span></li>
-    <li class="news-item"><span class="badge-accent">Jun 2023</span><span>Released the Pedestrian Situated Intent Dataset (<a href="https://github.com/PSI-Intention2022/PSI-Dataset">PSI 2.0</a>) and the upcoming <a href="https://github.com/PSI-Intention2022/PSI-Competition">IEEE ITSS Student Competition in Pedestrian and Driver Behavior Prediction</a> for automated driving.</span></li>
-    <li class="news-item"><span class="badge-accent">Mar 2023</span><span>Our paper about few-shot domain adaptation is accepted by <strong>IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Feb 2023</span><span>Our paper about domain generalization is accepted by <strong>IEEE Transactions on Image Processing (TIP)</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jul 2022</span><span>Our paper about interpretable driving decision prediction is accepted by <strong>ECCV 2022</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jun 2022</span><span>Serving as a volunteer mentor for CVPR 2022 welcoming students from underrepresented groups and first-time attendees to AI and computer vision.</span></li>
-    <li class="news-item"><span class="badge-accent">Jun 2022</span><span>Started a new position as a <strong>Computer Vision Intern</strong> at <em>Zillow Group, Inc.</em></span></li>
-    <li class="news-item"><span class="badge-accent">May 2022</span><span>One paper on domain adaptation accepted by <strong>IEEE TPAMI</strong>. Congratulations to Haifeng.</span></li>
-    <li class="news-item"><span class="badge-accent">May 2022</span><span>Our paper about sketch-based image retrieval is accepted by <strong>IEEE TIP</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Apr 2022</span><span>Passed the oral qualifying exam and became a Ph.D. candidate officially.</span></li>
-    <li class="news-item"><span class="badge-accent">Mar 2022</span><span>Our <a href="http://situated-intent.net/pedestrian_dataset/">Pedestrian Situated Intention Dataset</a> is now available for use.</span></li>
-    <li class="news-item"><span class="badge-accent">Sep 2021</span><span>One paper accepted by <strong>IEEE TIP</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jul 2021</span><span>One paper accepted by <strong>ICCV 2021</strong> (<strong>Oral</strong>).</span></li>
-    <li class="news-item"><span class="badge-accent">Jul 2021</span><span>One paper accepted by <strong>ACM MM 2021</strong> (<strong>Oral</strong>).</span></li>
-    <li class="news-item"><span class="badge-accent">Jan 2021</span><span>Started my Ph.D. journey at Tulane University, USA.</span></li>
-    <li class="news-item"><span class="badge-accent">Aug 2020</span><span>One paper accepted by <strong>WACV 2021</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jul 2020</span><span>One paper accepted by <strong>ACM MM 2020</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jan 2020</span><span>One paper accepted by <strong>FG 2020</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Jan 2019</span><span>Began my Ph.D. journey at Purdue University, USA.</span></li>
-    <li class="news-item"><span class="badge-accent">Sep 2018</span><span>Started working as Research Assistant at Purdue University, USA.</span></li>
+    <li class="news-item"><span class="badge-accent">Dec 2026</span><span><strong>Latent Bridge</strong> (efficient dual-system VLA inference) accepted by <strong>ICLR 2027</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">Oct 2026</span><span>Two new preprints on arXiv: <strong>Gamma</strong> (grounded multi-agent memory for manipulation) and <strong>Diffusion Meta-Prompting and Steering</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">2026</span><span><strong>PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions</strong> accepted by <strong>NeurIPS 2026</strong> (Datasets and Benchmarks Track).</span></li>
+    <li class="news-item"><span class="badge-accent">2026</span><span><strong>ForeSea</strong> (multi-modal forensic video search) accepted by <strong>ECCV 2026</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">2026</span><span><strong>VLMs Guided Interpretable Decision Making for Autonomous Driving</strong> accepted by <strong>WACV 2026</strong>.</span></li>
   </ul>
 </section>
 
