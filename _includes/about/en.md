@@ -43,6 +43,7 @@
     <span>Latest updates</span>
   </div>
   <ul class="news-list">
+    <li class="news-item"><span class="badge-accent">Upcoming</span><span>Co-organizing the <a href="https://lpcv.ai"><strong>2027 Low-Power Computer Vision Challenge (LPCVC)</strong></a> — registration opens <strong>Feb 1, 2027</strong> (submissions Mar 1 – Apr 30, 2027).</span></li>
     <li class="news-item"><span class="badge-accent">Dec 16, 2026</span><span><strong>Latent Bridge</strong> (efficient dual-system VLA inference) accepted by <strong>ICLR 2027</strong>.</span></li>
     <li class="news-item"><span class="badge-accent">Oct 2026</span><span>Two new preprints on arXiv: <strong>Gamma</strong> (grounded multi-agent memory for manipulation) and <strong>Diffusion Meta-Prompting and Steering</strong>.</span></li>
     <li class="news-item"><span class="badge-accent">Sep 24, 2026</span><span><strong>PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions</strong> accepted by <strong>NeurIPS 2026</strong> (Datasets and Benchmarks Track).</span></li>
