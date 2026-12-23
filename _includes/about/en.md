@@ -56,97 +56,66 @@
 <section class="section-block" id="experience">
   <div class="section-heading">
     <h2>Career &amp; Academic Timeline</h2>
-    <span>Work, research &amp; education</span>
   </div>
   <div class="timeline">
     <div class="timeline-item">
       <span class="timeline-dot" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/qualcomm_logo.jpg' | prepend: site.baseurl }}" alt="Qualcomm">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-work">Work</span>
-            <a href="https://www.qualcomm.com">Qualcomm Technologies, Inc.</a>
-          </div>
-          <span class="timeline-item__date">Aug. 2023 – Present</span>
-        </div>
-        <div class="timeline-item__sub">Senior Machine Learning Researcher · Multimedia R&amp;D · San Diego, USA</div>
+      <div class="timeline-item__heading">
+        <span class="badge-work">Work</span>
+        <a href="https://www.qualcomm.com">Qualcomm Technologies, Inc.</a>
+        <span class="timeline-item__role">Senior Machine Learning Researcher</span>
       </div>
+      <span class="timeline-item__date">Aug 2023 – Present</span>
     </div>
 
     <div class="timeline-item">
       <span class="timeline-dot timeline-dot--edu" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/tulane_logo_square.png' | prepend: site.baseurl }}" alt="Tulane University">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-edu">Degree</span>
-            <a href="https://sse.tulane.edu/cs">Tulane University</a>
-          </div>
-          <span class="timeline-item__date">Jan. 2021 – Aug. 2023</span>
-        </div>
-        <div class="timeline-item__sub"><strong>Ph.D.</strong> in Computer Science &amp; Research Assistant · Advisor: Prof. <a href="http://www.cs.tulane.edu/~zding1/">Zhengming (Allan) Ding</a> · New Orleans, USA<br>Interpretable ML, Domain Adaptation, Multi-view Learning</div>
+      <div class="timeline-item__heading">
+        <span class="badge-edu">Degree</span>
+        <a href="https://sse.tulane.edu/cs">Tulane University</a>
+        <span class="timeline-item__role">Ph.D. in Computer Science (RA)</span>
       </div>
+      <span class="timeline-item__date">Jan 2021 – Aug 2023</span>
     </div>
 
     <div class="timeline-item">
       <span class="timeline-dot" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/zillow_logo.png' | prepend: site.baseurl }}" alt="Zillow Group">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-work">Intern</span>
-            <a href="https://www.zillowgroup.com">Zillow Group</a>
-          </div>
-          <span class="timeline-item__date">June 2022 – Dec. 2022</span>
-        </div>
-        <div class="timeline-item__sub">Computer Vision Intern · Dr. <a href="https://sites.google.com/site/lichenwang123/">Lichen Wang</a>, Dr. <a href="http://www.singbingkang.com">Sing Bing Kang</a> · Seattle, USA<br>Transfer Learning, Indoor Visual Analysis</div>
+      <div class="timeline-item__heading">
+        <span class="badge-work">Intern</span>
+        <a href="https://www.zillowgroup.com">Zillow Group</a>
+        <span class="timeline-item__role">Computer Vision Intern</span>
       </div>
+      <span class="timeline-item__date">Jun 2022 – Dec 2022</span>
     </div>
 
     <div class="timeline-item">
       <span class="timeline-dot timeline-dot--edu" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/purdue_logo_square.png' | prepend: site.baseurl }}" alt="Purdue University">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-edu">Degree</span>
-            <a href="https://engineering.purdue.edu/ECE">Purdue University</a>
-          </div>
-          <span class="timeline-item__date">Sep. 2018 – Dec. 2020</span>
-        </div>
-        <div class="timeline-item__sub"><strong>Ph.D.</strong> Student in ECE (transferred out) &amp; Research Assistant · Advisor: Prof. <a href="http://www.cs.tulane.edu/~zding1/">Zhengming (Allan) Ding</a> · Indianapolis, USA<br>Transfer Learning, Domain Adaptation, Fairness Learning</div>
+      <div class="timeline-item__heading">
+        <span class="badge-edu">Degree</span>
+        <a href="https://engineering.purdue.edu/ECE">Purdue University</a>
+        <span class="timeline-item__role">Ph.D. Student in ECE (RA, transferred)</span>
       </div>
+      <span class="timeline-item__date">Sep 2018 – Dec 2020</span>
     </div>
 
     <div class="timeline-item">
       <span class="timeline-dot timeline-dot--edu" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/neu_logo_red.png' | prepend: site.baseurl }}" alt="Northeastern University">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-edu">Degree</span>
-            <a href="https://ece.northeastern.edu/">Northeastern University</a>
-          </div>
-          <span class="timeline-item__date">Sep. 2016 – Jul. 2018</span>
-        </div>
-        <div class="timeline-item__sub"><strong>M.S.</strong> in Computer System Engineering &amp; <a href="https://web.northeastern.edu/smilelab/">SMILE Lab</a> RA · Prof. <a href="http://www1.ece.neu.edu/~yunfu/">Yun Raymond Fu</a> · Boston, USA<br>Multi-view Learning, Action Recognition</div>
+      <div class="timeline-item__heading">
+        <span class="badge-edu">Degree</span>
+        <a href="https://ece.northeastern.edu/">Northeastern University</a>
+        <span class="timeline-item__role">M.S. in Computer System Engineering (<a href="https://web.northeastern.edu/smilelab/">SMILE Lab</a> RA)</span>
       </div>
+      <span class="timeline-item__date">Sep 2016 – Jul 2018</span>
     </div>
 
     <div class="timeline-item">
       <span class="timeline-dot timeline-dot--edu" aria-hidden="true"></span>
-      <img class="entry-card__logo" src="{{ '/img/logos/xjtu_logo.png' | prepend: site.baseurl }}" alt="Xi'an Jiaotong University">
-      <div class="timeline-item__body">
-        <div class="timeline-item__top">
-          <div class="timeline-item__heading">
-            <span class="badge-edu">Degree</span>
-            <a href="http://en.xjtu.edu.cn/">Xi'an Jiaotong University</a>
-          </div>
-          <span class="timeline-item__date">Sep. 2012 – Jul. 2016</span>
-        </div>
-        <div class="timeline-item__sub"><strong>B.S.</strong> in Electronic Science and Technology &amp; Research Assistant (2015–2016) · Xi'an, China</div>
+      <div class="timeline-item__heading">
+        <span class="badge-edu">Degree</span>
+        <a href="http://en.xjtu.edu.cn/">Xi'an Jiaotong University</a>
+        <span class="timeline-item__role">B.S. in Electronic Science &amp; Technology (RA)</span>
       </div>
+      <span class="timeline-item__date">Sep 2012 – Jul 2016</span>
     </div>
   </div>
 </section>

@@ -456,22 +456,24 @@ h1, h2, h3, h4 {
   white-space: nowrap;
 }
 
-/* Career & Academic Timeline */
+/* Career & Academic Timeline (matches compact Option 3 design) */
 .timeline {
   position: relative;
-  margin-left: 0.4rem;
-  padding-left: 1.65rem;
+  margin-left: 6px;
+  padding-left: 24px;
   border-left: 2px solid var(--border);
   display: grid;
-  gap: 0.85rem;
+  gap: 0.7rem;
 }
 
 .timeline-item {
   position: relative;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 1rem;
-  padding: 0.9rem 1.1rem;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding: 0.78rem 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -485,7 +487,9 @@ h1, h2, h3, h4 {
 
 .timeline-dot {
   position: absolute;
-  left: -2.08rem;
+  left: -32px;
+  top: 50%;
+  transform: translateY(-50%);
   width: 12px;
   height: 12px;
   border-radius: 50%;
@@ -497,25 +501,12 @@ h1, h2, h3, h4 {
   background: var(--edu-fg);
 }
 
-.timeline-item__body {
-  flex: 1 1 auto;
-  min-width: 0;
-}
-
-.timeline-item__top {
+.timeline-item__heading {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.4rem 0.75rem;
-}
-
-.timeline-item__heading {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-  font-size: 0.96rem;
+  gap: 0.4rem 0.55rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--text);
 }
@@ -528,18 +519,17 @@ h1, h2, h3, h4 {
   color: var(--accent);
 }
 
+.timeline-item__role {
+  font-size: 0.84rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
 .timeline-item__date {
   font-size: 0.78rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   color: var(--text-subtle);
   white-space: nowrap;
-}
-
-.timeline-item__sub {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  margin-top: 0.25rem;
-  line-height: 1.5;
 }
 
 /* Experience & Education Cards */
