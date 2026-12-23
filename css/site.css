@@ -414,7 +414,7 @@ h1, h2, h3, h4 {
 
 .news-item {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: 118px minmax(0, 1fr);
   align-items: baseline;
   gap: 0.9rem;
   font-size: 0.93rem;
@@ -592,6 +592,7 @@ h1, h2, h3, h4 {
   width: 196px;
   height: 118px;
   object-fit: cover;
+  object-position: top center;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: #ffffff;

@@ -43,11 +43,11 @@
     <span>Latest updates</span>
   </div>
   <ul class="news-list">
-    <li class="news-item"><span class="badge-accent">Dec 2026</span><span><strong>Latent Bridge</strong> (efficient dual-system VLA inference) accepted by <strong>ICLR 2027</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">Dec 16, 2026</span><span><strong>Latent Bridge</strong> (efficient dual-system VLA inference) accepted by <strong>ICLR 2027</strong>.</span></li>
     <li class="news-item"><span class="badge-accent">Oct 2026</span><span>Two new preprints on arXiv: <strong>Gamma</strong> (grounded multi-agent memory for manipulation) and <strong>Diffusion Meta-Prompting and Steering</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">2026</span><span><strong>PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions</strong> accepted by <strong>NeurIPS 2026</strong> (Datasets and Benchmarks Track).</span></li>
-    <li class="news-item"><span class="badge-accent">2026</span><span><strong>ForeSea</strong> (multi-modal forensic video search) accepted by <strong>ECCV 2026</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">2026</span><span><strong>VLMs Guided Interpretable Decision Making for Autonomous Driving</strong> accepted by <strong>WACV 2026</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">Sep 24, 2026</span><span><strong>PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions</strong> accepted by <strong>NeurIPS 2026</strong> (Datasets and Benchmarks Track).</span></li>
+    <li class="news-item"><span class="badge-accent">Jun 17, 2026</span><span><strong>ForeSea</strong> (multi-modal forensic video search) accepted by <strong>ECCV 2026</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">Nov 6, 2025</span><span><strong>VLMs Guided Interpretable Decision Making for Autonomous Driving</strong> accepted by <strong>WACV 2026</strong>.</span></li>
   </ul>
 </section>
 
@@ -170,8 +170,8 @@
 
 <section class="section-block" id="publications">
   <div class="section-heading">
-    <h2>Publications</h2>
-    <span><a href="{{ '/research/' | prepend: site.baseurl }}">View full research page &rarr;</a></span>
+    <h2>First-Author Publications</h2>
+    <span><a href="{{ '/research/' | prepend: site.baseurl }}">View full research page ({{ site.data.publications.size }}) &rarr;</a></span>
   </div>
   {% include publications.html mode="compact" %}
 </section>

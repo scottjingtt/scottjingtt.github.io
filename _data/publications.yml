@@ -1,6 +1,137 @@
-# ================= JOURNAL PAPERS =================
+- id: LatentBridge
+  type: conference
+  first_author: false
+  date: "2026-12-16"
+  title: "Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference"
+  authors: "Liu, Y., Y. Li, Z. Tang, Y. Zheng, Y. Lin, Q. Wang, Y. Li, S. Liu, S. Zhang, <strong>Taotao Jing</strong>, et al."
+  venue: "International Conference on Learning Representations"
+  venue_short: "ICLR"
+  year: 2027
+  image: "/img/research/LatentBridge.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2605.02739"
+  code:
+  data:
+
+- id: Gamma
+  type: preprint
+  first_author: false
+  date: "2026-10-15"
+  title: "Gamma: Grounded Multi-Agent Memory with Mechanical Audit for Memory-Intensive Manipulation"
+  authors: "Liu, Y., Y. Lin, Z. Tang, Y. Zheng, Y. Li, S. Zhang, Y. Li, <strong>Taotao Jing</strong>, S. Liu, D. Gao, et al."
+  venue: "arXiv preprint arXiv:2610.12793"
+  year: 2026
+  image: "/img/research/Gamma.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2610.12793"
+  code:
+  data:
+
+- id: DiffusionMetaPrompting
+  type: preprint
+  first_author: false
+  date: "2026-10-10"
+  title: "Diffusion Meta-Prompting and Steering for Generalizable Foundation Model Adaptation"
+  authors: "Sridhar, Deepak, Yi Li, Kartikeya Bhardwaj, Shuangjun Liu, <strong>Taotao Jing</strong>, Yuan Li, Shuai Zhang, Jiancheng Lyu, Dashan Gao, and Nuno Vasconcelos"
+  venue: "arXiv preprint arXiv:2610.11067"
+  year: 2026
+  image: "/img/research/DiffusionMetaPrompting.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2610.11067"
+  code:
+  data:
+
+- id: PSI
+  type: conference
+  first_author: true
+  date: "2026-09-24"
+  title: "PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions"
+  authors: "<strong>Jing, Taotao</strong>, Tina Chen, Renran Tian, Yaobin Chen, Joshua Domeyer, Heishiro Toyoda, Rini Sherony, and Zhengming Ding"
+  venue: "Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)"
+  venue_short: "NeurIPS"
+  year: 2026
+  image: "/img/research/PSI.png"
+  page: "/2022/03/11/PSI/index.html"
+  pdf: "https://arxiv.org/pdf/2112.02604.pdf"
+  code: "https://github.com/PSI-Intention2022/PSI-Intention"
+  data: "http://situated-intent.net/pedestrian_dataset/"
+
+- id: ForeSea
+  type: conference
+  first_author: false
+  date: "2026-06-17"
+  title: "ForeSea: AI Forensic Search with Multi-modal Queries for Video Surveillance"
+  authors: "Park, Hyojin, Yi Li, Janghoon Cho, Sungha Choi, Jungsoo Lee, <strong>Taotao Jing</strong>, Shuai Zhang, Munawar Hayat, Dashan Gao, Ning Bi, and Fatih Porikli"
+  venue: "European Conference on Computer Vision"
+  venue_short: "ECCV"
+  year: 2026
+  image: "/img/research/ForeSea.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2603.22872"
+  code:
+  data:
+
+- id: CoMET
+  type: preprint
+  first_author: false
+  date: "2026-06-15"
+  title: "Conditional Multi-Event Temporal Grounding in Long-Form Video"
+  authors: "Zou, Yuanhao, A. Kulkarni, L. Tonanez, L. Spencer, G. Sun, T. Ding, A. Deng, Yi Li, Shuangjun Liu, Yuan Li, Dashan Gao, Ning Bi, <strong>Taotao Jing</strong>, Shuai Zhang, and Chen Chen"
+  venue: "arXiv preprint arXiv:2606.15320"
+  year: 2026
+  image: "/img/research/CoMET.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2606.15320"
+  code:
+  data:
+
+- id: LPCVC2025
+  type: preprint
+  first_author: false
+  date: "2026-04-19"
+  title: "Evaluation of Winning Solutions of 2025 Low Power Computer Vision Challenge"
+  authors: "Ye, Zihao, Yung-Hsiang Lu, Xiao Hu, Shuai Zhang, <strong>Taotao Jing</strong>, Xin Li, Zhen Yao, et al."
+  venue: "arXiv preprint arXiv:2604.19054"
+  year: 2026
+  image: "/img/research/LPCVC2025.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2604.19054"
+  code:
+  data:
+
+- id: DiSa
+  type: preprint
+  first_author: false
+  date: "2026-01-20"
+  title: "DiSa: Saliency-Aware Foreground-Background Disentangled Framework for Open-Vocabulary Semantic Segmentation"
+  authors: "Yao, Zhen, Xin Li, <strong>Taotao Jing</strong>, Shuai Zhang, and Mooi Choo Chuah"
+  venue: "arXiv preprint arXiv:2601.20064"
+  year: 2026
+  image: "/img/research/DiSa.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2601.20064"
+  code:
+  data:
+
+- id: VLMDriving
+  type: conference
+  first_author: false
+  date: "2025-11-06"
+  title: "VLMs Guided Interpretable Decision Making for Autonomous Driving"
+  authors: "Hu, Xin, <strong>Taotao Jing</strong>, Renran Tian, and Zhengming Ding"
+  venue: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
+  venue_short: "WACV"
+  year: 2026
+  image: "/img/research/VLMDriving.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2511.13881"
+  code:
+  data:
+
 - id: TOMM2025
   type: journal
+  first_author: true
+  date: "2025-06-01"
   title: "Interpretable Novel Target Discovery through Open-Set Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, Hongfu Liu, and Zhengming Ding"
   venue: "ACM Transactions on Multimedia Computing, Communications and Applications"
@@ -14,6 +145,8 @@
 
 - id: MindReaD
   type: journal
+  first_author: false
+  date: "2025-01-01"
   title: "MindReaD: Enhancing Pedestrian-Vehicle Interaction with Micro-Level Reasoning Data Annotation"
   authors: "Elahi, M. F., <strong>Taotao Jing</strong>, Zhengming Ding, and Renran Tian"
   venue: "International Journal of Human–Computer Interaction"
@@ -21,12 +154,14 @@
   year: 2025
   image:
   page:
-  pdf:
+  pdf: "https://doi.org/10.1080/10447318.2024.2406053"
   code:
   data:
 
 - id: EML2024
   type: journal
+  first_author: false
+  date: "2024-08-01"
   title: "Rapid Prediction of Grain Boundary Network Evolution in Nanomaterials Utilizing a Generative Machine Learning Approach"
   authors: "Wang, Y., A. Kazemi, <strong>Taotao Jing</strong>, Zhengming Ding, L. Li, and S. Yang"
   venue: "Extreme Mechanics Letters"
@@ -34,12 +169,29 @@
   year: 2024
   image:
   page:
-  pdf:
+  pdf: "https://doi.org/10.1016/j.eml.2024.102172"
+  code:
+  data:
+
+- id: iBARLE
+  type: conference
+  first_author: true
+  date: "2024-01-01"
+  title: "iBARLE: imBalance-Aware Room Layout Estimation"
+  authors: "<strong>Jing, Taotao</strong>, Lichen Wang, Naji Khosravan, Zhiqiang Wan, Zachary Bessinger, Zhengming Ding, and Sing Bing Kang"
+  venue: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
+  venue_short: "WACV"
+  year: 2024
+  image: "/img/research/iBARLE.png"
+  page:
+  pdf: "https://arxiv.org/pdf/2308.15050.pdf"
   code:
   data:
 
 - id: MAF
   type: journal
+  first_author: true
+  date: "2023-03-29"
   title: "Marginalized Augmented Few-shot Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, Jihun Hamm, and Zhengming Ding"
   venue: "IEEE Transactions on Neural Networks and Learning Systems"
@@ -47,12 +199,14 @@
   year: 2023
   image: "/img/research/MAF.png"
   page:
-  pdf:
+  pdf: "https://ieeexplore.ieee.org/document/10091040"
   code:
   data:
 
 - id: IDG
   type: journal
+  first_author: false
+  date: "2023-02-01"
   title: "Generative Inference Network for Imbalanced Domain Generalization"
   authors: "Xia, Haifeng, <strong>Taotao Jing</strong>, and Zhengming Ding"
   venue: "IEEE Transactions on Image Processing"
@@ -64,8 +218,25 @@
   code: "https://github.com/HaifengXia/IDG"
   data:
 
+- id: InAction
+  type: conference
+  first_author: true
+  date: "2022-07-03"
+  title: "InAction: Interpretable Action Decision Making for Autonomous Driving"
+  authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, Renran Tian, Haoran Ding, Xiao Luo, Joshua Domeyer, Rini Sherony, and Zhengming Ding"
+  venue: "European Conference on Computer Vision"
+  venue_short: "ECCV"
+  year: 2022
+  image: "/img/research/InAction.png"
+  page: "/2022/07/03/InAction/index.html"
+  pdf: "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1109_ECCV_2022_paper.php"
+  code: "https://github.com/scottjingtt/InAction"
+  data:
+
 - id: MSGD
   type: journal
+  first_author: false
+  date: "2022-06-03"
   title: "Maximum Structural Generation Discrepancy for Unsupervised Domain Adaptation"
   authors: "Xia, Haifeng, <strong>Taotao Jing</strong>, and Zhengming Ding"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
@@ -79,6 +250,8 @@
 
 - id: AMF
   type: journal
+  first_author: true
+  date: "2022-05-02"
   title: "Augmented Multi-Modality Fusion for Generalized Zero-Shot Sketch-based Visual Retrieval"
   authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, Jihun Hamm, and Zhengming Ding"
   venue: "IEEE Transactions on Image Processing"
@@ -92,6 +265,8 @@
 
 - id: TFKT
   type: journal
+  first_author: true
+  date: "2021-09-01"
   title: "Towards Fair Knowledge Transfer for Imbalanced Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, Bingrong Xu, and Zhengming Ding"
   venue: "IEEE Transactions on Image Processing"
@@ -103,87 +278,10 @@
   code: "https://github.com/scottjingtt/TFKT"
   data:
 
-# ================= CONFERENCE PAPERS =================
-- id: LatentBridge
-  type: conference
-  title: "Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference"
-  authors: "Liu, Y., Y. Li, Z. Tang, Y. Zheng, Y. Lin, Q. Wang, Y. Li, S. Liu, S. Zhang, <strong>Taotao Jing</strong>, et al."
-  venue: "International Conference on Learning Representations"
-  venue_short: "ICLR"
-  year: 2027
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2605.02739"
-  code:
-  data:
-
-- id: ForeSea
-  type: conference
-  title: "ForeSea: AI Forensic Search with Multi-modal Queries for Video Surveillance"
-  authors: "Park, Hyojin, Yi Li, Janghoon Cho, Sungha Choi, Jungsoo Lee, <strong>Taotao Jing</strong>, Shuai Zhang, Munawar Hayat, Dashan Gao, Ning Bi, and Fatih Porikli"
-  venue: "European Conference on Computer Vision"
-  venue_short: "ECCV"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2603.22872"
-  code:
-  data:
-
-- id: VLMDriving
-  type: conference
-  title: "VLMs Guided Interpretable Decision Making for Autonomous Driving"
-  authors: "Hu, Xin, <strong>Taotao Jing</strong>, Renran Tian, and Zhengming Ding"
-  venue: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
-  venue_short: "WACV"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2511.13881"
-  code:
-  data:
-
-- id: PSI
-  type: conference
-  title: "PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions"
-  authors: "<strong>Jing, Taotao</strong>, Tina Chen, Renran Tian, Yaobin Chen, Joshua Domeyer, Heishiro Toyoda, Rini Sherony, and Zhengming Ding"
-  venue: "Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)"
-  venue_short: "NeurIPS"
-  year: 2026
-  image: "/img/research/PSI.png"
-  page: "/2022/03/11/PSI/index.html"
-  pdf: "https://arxiv.org/pdf/2112.02604.pdf"
-  code: "https://github.com/PSI-Intention2022/PSI-Intention"
-  data: "http://situated-intent.net/pedestrian_dataset/"
-
-- id: iBARLE
-  type: conference
-  title: "iBARLE: imBalance-Aware Room Layout Estimation"
-  authors: "<strong>Jing, Taotao</strong>, Lichen Wang, Naji Khosravan, Zhiqiang Wan, Zachary Bessinger, Zhengming Ding, and Sing Bing Kang"
-  venue: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision"
-  venue_short: "WACV"
-  year: 2024
-  image: "/img/research/iBARLE.png"
-  page:
-  pdf: "https://arxiv.org/pdf/2308.15050.pdf"
-  code:
-  data:
-
-- id: InAction
-  type: conference
-  title: "InAction: Interpretable Action Decision Making for Autonomous Driving"
-  authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, Renran Tian, Haoran Ding, Xiao Luo, Joshua Domeyer, Rini Sherony, and Zhengming Ding"
-  venue: "European Conference on Computer Vision"
-  venue_short: "ECCV"
-  year: 2022
-  image: "/img/research/InAction.png"
-  page: "/2022/07/03/InAction/index.html"
-  pdf:
-  code:
-  data:
-
 - id: SROSDA
   type: conference
+  first_author: true
+  date: "2021-07-02"
   title: "Towards Novel Target Discovery Through Open-Set Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, Hongfu Liu, and Zhengming Ding"
   venue: "International Conference on Computer Vision"
@@ -198,6 +296,8 @@
 
 - id: DHLing
   type: conference
+  first_author: false
+  date: "2021-07-01"
   title: "Semi-supervised Domain Adaptive Retrieval via Discriminative Hashing Learning"
   authors: "Xia, Haifeng, <strong>Taotao Jing</strong>, Chen Chen, and Zhengming Ding"
   venue: "ACM International Conference on Multimedia"
@@ -212,6 +312,8 @@
 
 - id: ADCN
   type: conference
+  first_author: true
+  date: "2021-01-01"
   title: "Adversarial Dual Distinct Classifiers for Unsupervised Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, and Zhengming Ding"
   venue: "IEEE Winter Conference on Applications of Computer Vision"
@@ -225,6 +327,8 @@
 
 - id: AAKT
   type: conference
+  first_author: true
+  date: "2020-07-01"
   title: "Adaptively-Accumulated Knowledge Transfer for Partial Domain Adaptation"
   authors: "<strong>Jing, Taotao</strong>, Haifeng Xia, and Zhengming Ding"
   venue: "ACM International Conference on Multimedia"
@@ -236,8 +340,24 @@
   code:
   data:
 
+- id: DCDF
+  type: preprint
+  first_author: true
+  date: "2020-08-26"
+  title: "Discriminative Cross-Domain Feature Learning for Partial Domain Adaptation"
+  authors: "<strong>Jing, Taotao</strong>, Ming Shao, and Zhengming Ding"
+  venue: "arXiv preprint arXiv:2008.11360"
+  year: 2020
+  image: "/img/research/DCDF.png"
+  page:
+  pdf: "https://arxiv.org/abs/2008.11360"
+  code:
+  data:
+
 - id: EV
   type: conference
+  first_author: false
+  date: "2020-01-01"
   title: "EV-Action: Electromyography-Vision Multi-Modal Action Dataset"
   authors: "Wang, Lichen, Bin Sun, Joseph Robinson, <strong>Taotao Jing</strong>, and Yun Fu"
   venue: "IEEE International Conference on Automatic Face and Gesture Recognition"
@@ -247,77 +367,4 @@
   page: "/2022/03/11/EVAction/index.html"
   pdf: "https://arxiv.org/pdf/1904.12602.pdf"
   code: "https://github.com/wanglichenxj/EV-Action-Electromyography-Vision-Multi-Modal-Action-Dataset"
-  data:
-
-# ================= PREPRINTS =================
-- id: Gamma
-  type: preprint
-  title: "Gamma: Grounded Multi-Agent Memory with Mechanical Audit for Memory-Intensive Manipulation"
-  authors: "Liu, Y., Y. Lin, Z. Tang, Y. Zheng, Y. Li, S. Zhang, Y. Li, <strong>Taotao Jing</strong>, S. Liu, D. Gao, et al."
-  venue: "arXiv preprint arXiv:2610.12793"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2610.12793"
-  code:
-  data:
-
-- id: DiffusionMetaPrompting
-  type: preprint
-  title: "Diffusion Meta-Prompting and Steering for Generalizable Foundation Model Adaptation"
-  authors: "Sridhar, Deepak, Yi Li, Kartikeya Bhardwaj, Shuangjun Liu, <strong>Taotao Jing</strong>, Yuan Li, Shuai Zhang, Jiancheng Lyu, Dashan Gao, and Nuno Vasconcelos"
-  venue: "arXiv preprint arXiv:2610.11067"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2610.11067"
-  code:
-  data:
-
-- id: CoMET
-  type: preprint
-  title: "Conditional Multi-Event Temporal Grounding in Long-Form Video"
-  authors: "Zou, Yuanhao, A. Kulkarni, L. Tonanez, L. Spencer, G. Sun, T. Ding, A. Deng, Yi Li, Shuangjun Liu, Yuan Li, Dashan Gao, Ning Bi, <strong>Taotao Jing</strong>, Shuai Zhang, and Chen Chen"
-  venue: "arXiv preprint arXiv:2606.15320"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2606.15320"
-  code:
-  data:
-
-- id: LPCVC2025
-  type: preprint
-  title: "Evaluation of Winning Solutions of 2025 Low Power Computer Vision Challenge"
-  authors: "Ye, Zihao, Yung-Hsiang Lu, Xiao Hu, Shuai Zhang, <strong>Taotao Jing</strong>, Xin Li, Zhen Yao, et al."
-  venue: "arXiv preprint arXiv:2604.19054"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2604.19054"
-  code:
-  data:
-
-- id: DiSa
-  type: preprint
-  title: "DiSa: Saliency-Aware Foreground-Background Disentangled Framework for Open-Vocabulary Semantic Segmentation"
-  authors: "Yao, Zhen, Xin Li, <strong>Taotao Jing</strong>, Shuai Zhang, and Mooi Choo Chuah"
-  venue: "arXiv preprint arXiv:2601.20064"
-  year: 2026
-  image:
-  page:
-  pdf: "https://arxiv.org/pdf/2601.20064"
-  code:
-  data:
-
-- id: DCDF
-  type: preprint
-  title: "Discriminative Cross-Domain Feature Learning for Partial Domain Adaptation"
-  authors: "<strong>Jing, Taotao</strong>, Ming Shao, and Zhengming Ding"
-  venue: "arXiv preprint arXiv:2008.11360"
-  year: 2020
-  image: "/img/research/DCDF.png"
-  page:
-  pdf: "https://arxiv.org/abs/2008.11360"
-  code:
   data:
