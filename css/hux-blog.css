@@ -1694,3 +1694,7 @@ img::-moz-selection {
 .no-scroll {
   overflow-y: hidden;
 }
+/* Avoid Bootstrap 3 black focus ring on mouse click while keeping keyboard focus visible */
+a:focus:not(:focus-visible) {
+  outline: none;
+}
