@@ -1,16 +1,11 @@
 ---
 layout: default
-title: 404
-hide-in-nav: true
-description: "你来到了没有知识的荒原 :("
-header-img: "img/website/404-bg.jpg"
+title: "404"
 permalink: /404.html
 ---
 
-
-<!-- Page Header -->
-{% include intro-header.html type="page" short='true' %}
-
-<script>
-	document.body.classList.add('page-fullscreen');
-</script>
+<div class="not-found">
+  <div class="not-found__code">404</div>
+  <p>Sorry, the page you're looking for doesn't exist.</p>
+  <a class="btn-primary" href="{{ site.baseurl }}/">Back to Home</a>
+</div>

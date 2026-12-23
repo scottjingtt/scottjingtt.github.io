@@ -1,11 +1,7 @@
 ---
-layout: page
+layout: default
 title: "About"
 description: "About who I am."
-header-img: "img/website/about-bg.jpg"
 ---
 
-<div class="post-container">
-    {% capture about_en %}{% include about/en.md %}{% endcapture %}
-    {{ about_en | markdownify }}
-</div>
+{% include about/en.md %}

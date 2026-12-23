@@ -4,49 +4,61 @@
 {% if mode == "cards" %}
 <div class="paper-list">
   {% for paper in publications %}
-  <article class="paper-card{% unless paper.image %} paper-card--no-image{% endunless %}" id="{{ paper.id }}">
+  <article class="paper-card{% unless paper.image %} paper-card--no-image{% endunless %}" id="{{ paper.id }}" data-pub-type="{{ paper.type }}">
     {% if paper.image %}
     <img class="paper-card__image" src="{{ paper.image | prepend: site.baseurl }}" alt="{{ paper.id }}" loading="lazy">
     {% endif %}
-    <div class="paper-card__body">
-      <div class="paper-card__title">
-        <strong>
-          {% if paper.page %}
-          <a href="{{ paper.page | prepend: site.baseurl }}">{{ paper.title }}</a>
-          {% else %}
-          {{ paper.title }}
-          {% endif %}
-        </strong>
+    <div>
+      <div class="paper-card__meta">
+        <span class="badge-accent">{% if paper.venue_short %}{{ paper.venue_short }}{% else %}arXiv{% endif %} {{ paper.year }}{% if paper.note %} · {{ paper.note }}{% endif %}</span>
+        <span class="paper-card__type">{{ paper.type }}</span>
       </div>
-      <div class="paper-card__authors">{{ paper.authors }}</div>
-      <div class="paper-card__venue">
-        <em>{{ paper.venue }}</em>{% if paper.venue_short %} (<strong>{{ paper.venue_short }}</strong>){% endif %}{% if paper.note %} (<strong>{{ paper.note }}</strong>){% endif %}, {{ paper.year }}
-      </div>
+      <h2 class="paper-card__title">
+        {% if paper.page %}
+        <a href="{{ paper.page | prepend: site.baseurl }}">{{ paper.title }}</a>
+        {% else %}
+        {{ paper.title }}
+        {% endif %}
+      </h2>
+      <p class="paper-card__authors">{{ paper.authors }}</p>
+      <p class="paper-card__venue"><em>{{ paper.venue }}</em>, {{ paper.year }}</p>
       <div class="paper-card__links">
-        {% if paper.pdf %}<a href="{{ paper.pdf }}">[PDF]</a>{% else %}<span class="pub-link-placeholder">[PDF]</span>{% endif %}
-        {% if paper.code %}<a href="{{ paper.code }}">[Code]</a>{% else %}<span class="pub-link-placeholder">[Code]</span>{% endif %}
-        {% if paper.data %}<a href="{{ paper.data }}">[Data]</a>{% endif %}
+        {% if paper.pdf %}<a class="pill pill-sm" href="{{ paper.pdf }}">PDF</a>{% else %}<span class="pill-placeholder">PDF</span>{% endif %}
+        {% if paper.code %}<a class="pill pill-sm" href="{{ paper.code }}">Code</a>{% else %}<span class="pill-placeholder">Code</span>{% endif %}
+        {% if paper.data %}<a class="pill pill-sm" href="{{ paper.data }}">Data</a>{% endif %}
+        {% if paper.page %}<a class="pill pill-sm" href="{{ paper.page | prepend: site.baseurl }}">Project Page</a>{% endif %}
       </div>
     </div>
   </article>
   {% endfor %}
 </div>
 {% else %}
-{% assign groups = "journal:Journal Paper,conference:Conference Paper,preprint:Preprint" | split: "," %}
+{% assign groups = "journal:Journal Papers,conference:Conference Papers,preprint:Preprints" | split: "," %}
 {% for group in groups %}
 {% assign group_parts = group | split: ":" %}
 {% assign group_type = group_parts[0] %}
 {% assign group_title = group_parts[1] %}
-<p><strong>{{ group_title }}</strong></p>
+<div class="pub-group-title">{{ group_title }}</div>
 <ul class="pub-compact-list">
   {% for paper in publications %}
   {% if paper.type == group_type %}
-  <li>
-    {{ paper.authors }}. "{{ paper.title }}."
-    <em>{{ paper.venue }}</em>{% if paper.venue_short %} (<strong>{{ paper.venue_short }}</strong>){% endif %}{% if paper.note %} (<strong>{{ paper.note }}</strong>){% endif %}, {{ paper.year }}.
-    {% if paper.pdf %}[<a href="{{ paper.pdf }}">Paper</a>]{% else %}<span class="pub-link-placeholder">[Paper]</span>{% endif %}
-    {% if paper.code %}[<a href="{{ paper.code }}">Code</a>]{% else %}<span class="pub-link-placeholder">[Code]</span>{% endif %}
-    {% if paper.data %}[<a href="{{ paper.data }}">Data</a>]{% endif %}
+  <li class="pub-compact-item">
+    <div class="pub-compact-item__top">
+      <span class="pub-compact-item__title">
+        {% if paper.page %}
+        <a href="{{ paper.page | prepend: site.baseurl }}">{{ paper.title }}</a>
+        {% else %}
+        {{ paper.title }}
+        {% endif %}
+      </span>
+      <span class="badge-accent">{% if paper.venue_short %}{{ paper.venue_short }}{% else %}arXiv{% endif %} {{ paper.year }}{% if paper.note %} · {{ paper.note }}{% endif %}</span>
+    </div>
+    <div class="pub-compact-item__authors">{{ paper.authors }} · <em>{{ paper.venue }}</em></div>
+    <div class="pub-compact-item__links">
+      {% if paper.pdf %}<a class="pill pill-sm" href="{{ paper.pdf }}">Paper</a>{% else %}<span class="pill-placeholder">Paper</span>{% endif %}
+      {% if paper.code %}<a class="pill pill-sm" href="{{ paper.code }}">Code</a>{% else %}<span class="pill-placeholder">Code</span>{% endif %}
+      {% if paper.data %}<a class="pill pill-sm" href="{{ paper.data }}">Data</a>{% endif %}
+    </div>
   </li>
   {% endif %}
   {% endfor %}

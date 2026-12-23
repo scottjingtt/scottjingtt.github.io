@@ -1,18 +1,13 @@
-<!-- Search -->
-<div class="search-page">
-  <div class="search-icon-close-container">
-    <span class="search-icon-close">
-      <i class="fa fa-chevron-down"></i>
-    </span>
-  </div>
-  <div class="search-main container">
-    <div class="row">
-      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-        <form></form>
-        <input type="text" id="search-input" placeholder="$ grep...">
-        </form>
-        <div id="search-results" class="mini-post-list"></div>
-      </div>
+<div id="search-backdrop" class="search-backdrop hidden" data-search-url="{{ '/search.json' | prepend: site.baseurl }}" role="dialog" aria-modal="true" aria-label="Search posts and publications">
+  <div class="search-dialog">
+    <div class="search-dialog__bar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input id="search-input" class="search-dialog__input" type="search" placeholder="Search posts & publications (e.g. InAction, TPAMI, PSI)..." autocomplete="off">
+      <button id="search-close" class="search-dialog__esc" type="button">Esc</button>
     </div>
+    <div id="search-results" class="search-dialog__results"></div>
   </div>
 </div>

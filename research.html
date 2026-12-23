@@ -1,11 +1,25 @@
 ---
-layout: page
+layout: default
 title: Research
 description: Stay hungry. Stay foolish.
-background: '/img/website/contact-bg.jpg'
-form: false
 ---
 
-<div class="post-container">
-  {% include publications.html mode="cards" %}
+{% assign all_count = site.data.publications.size %}
+{% assign journal_count = site.data.publications | where: "type", "journal" | size %}
+{% assign conf_count = site.data.publications | where: "type", "conference" | size %}
+{% assign preprint_count = site.data.publications | where: "type", "preprint" | size %}
+
+<div class="page-header">
+  <div>
+    <h1>Research &amp; Publications</h1>
+    <p>Stay hungry. Stay foolish.</p>
+  </div>
+  <div class="filter-bar" role="group" aria-label="Filter publications by type">
+    <button class="btn-primary pill-sm" type="button" data-pub-filter="all">All ({{ all_count }})</button>
+    <button class="pill pill-sm" type="button" data-pub-filter="journal">Journal ({{ journal_count }})</button>
+    <button class="pill pill-sm" type="button" data-pub-filter="conference">Conference ({{ conf_count }})</button>
+    <button class="pill pill-sm" type="button" data-pub-filter="preprint">Preprint ({{ preprint_count }})</button>
+  </div>
 </div>
+
+{% include publications.html mode="cards" %}
