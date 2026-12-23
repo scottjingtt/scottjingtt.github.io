@@ -154,9 +154,12 @@
         <div class="service-group__label">Conference Reviewer</div>
         <div class="tag-wrap">
           <span class="pill pill-sm">NeurIPS</span>
-          <span class="pill pill-sm">IJCAI</span>
-          <span class="pill pill-sm">ECCV</span>
+          <span class="pill pill-sm">ICML</span>
+          <span class="pill pill-sm">ICLR</span>
           <span class="pill pill-sm">CVPR</span>
+          <span class="pill pill-sm">ECCV</span>
+          <span class="pill pill-sm">AAAI</span>
+          <span class="pill pill-sm">IJCAI</span>
           <span class="pill pill-sm">WACV</span>
           <span class="pill pill-sm">ECAI</span>
           <span class="pill pill-sm">ITSC</span>
@@ -165,9 +168,11 @@
       <div class="service-group">
         <div class="service-group__label">Journal Reviewer</div>
         <div class="tag-wrap">
-          <span class="pill pill-sm">Neurocomputing</span>
+          <span class="pill pill-sm">TPAMI</span>
           <span class="pill pill-sm">TNNLS</span>
+          <span class="pill pill-sm">TOMM</span>
           <span class="pill pill-sm">TCSVT</span>
+          <span class="pill pill-sm">Neurocomputing</span>
           <span class="pill pill-sm">IET Image Processing</span>
           <span class="pill pill-sm">JEI</span>
           <span class="pill pill-sm">Information Sciences</span>
