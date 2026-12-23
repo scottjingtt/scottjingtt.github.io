@@ -137,7 +137,7 @@
   venue: "ACM Transactions on Multimedia Computing, Communications and Applications"
   venue_short: "TOMM"
   year: 2025
-  image:
+  image: "/img/research/TOMM2025.png"
   page:
   pdf:
   code:
@@ -152,7 +152,7 @@
   venue: "International Journal of Human–Computer Interaction"
   venue_short: "IJHCI"
   year: 2025
-  image:
+  image: "/img/research/MindReaD.png"
   page:
   pdf: "https://doi.org/10.1080/10447318.2024.2406053"
   code:
@@ -167,7 +167,7 @@
   venue: "Extreme Mechanics Letters"
   venue_short: "EML"
   year: 2024
-  image:
+  image: "/img/research/EML2024.png"
   page:
   pdf: "https://doi.org/10.1016/j.eml.2024.102172"
   code:
