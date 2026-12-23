@@ -5,7 +5,7 @@
   <div class="profile-hero__body">
     <h1 class="profile-hero__name">Taotao (Scott) Jing, Ph.D.</h1>
     <p class="profile-hero__role">
-      Computer Vision Engineer, Senior · Multimedia R&amp;D, <strong>Qualcomm Inc.</strong>
+      Senior Machine Learning Researcher · Multimedia R&amp;D, <strong>Qualcomm Inc.</strong>
     </p>
     <p class="profile-hero__meta">
       San Diego, CA 92121, USA<br>
@@ -31,7 +31,7 @@
     <h2>Biography</h2>
   </div>
   <p class="bio-text">
-    I am a Senior Computer Vision Engineer in the Multimedia R&amp;D Team at Qualcomm Inc. I obtained my Ph.D. in Computer Science from <a href="https://sse.tulane.edu/cs">Tulane University, USA</a>, under the guidance of <a href="http://www.cs.tulane.edu/~zding1/">Prof. Zhengming Allan Ding</a>. My research expertise lies in <strong>Computer Vision, Transfer Learning, and Interpretable AI</strong>, encompassing diverse areas such as <em>Image Classification, Domain Adaptation, and Interpretable Autonomous Vehicle</em> tasks. Prior to my doctoral studies, I earned my Master's degree in Computer System Engineering from Northeastern University, USA, where I had the privilege of collaborating with <a href="http://www1.ece.neu.edu/~yunfu/">Professor Yun Raymond Fu</a> at <a href="https://web.northeastern.edu/smilelab/">SMILE Lab</a>. I initiated my academic journey with a Bachelor's degree from <a href="http://en.xjtu.edu.cn">Xi'an Jiaotong University, China</a>. My academic endeavors have endowed me with a resilient groundwork in state-of-the-art technologies and advanced research methodologies in the field of computer science. My fervent commitment to research is centered around cultivating transparent and dependable AI systems, thereby effectively narrowing the divide between human capabilities and artificial intelligence.
+    I am a Senior Machine Learning Researcher in the Multimedia R&amp;D team at Qualcomm Inc. My current research focuses on <strong>multimodal foundation models and agentic systems</strong>, <strong>visual perception and alignment across modalities</strong>, and <strong>embodied AI and robotic generalization</strong>, grounded in earlier work on <strong>transfer learning and interpretable AI</strong>. Previously, I earned my Ph.D. in Computer Science from <a href="https://sse.tulane.edu/cs">Tulane University</a>, advised by <a href="http://www.cs.tulane.edu/~zding1/">Prof. Zhengming (Allan) Ding</a>; my M.S. in Computer System Engineering from Northeastern University, collaborating with <a href="http://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond Fu</a> at <a href="https://web.northeastern.edu/smilelab/">SMILE Lab</a>; and my B.S. from <a href="http://en.xjtu.edu.cn">Xi'an Jiaotong University</a>. My research centers on building transparent, reliable, and adaptable AI systems that bridge human understanding and machine intelligence.
   </p>
 </section>
 
@@ -44,7 +44,7 @@
   </div>
   <ul class="news-list">
     <li class="news-item"><span class="badge-accent">Oct 2023</span><span>Our paper about panorama indoor room layout estimation is accepted by <strong>WACV 2024</strong>.</span></li>
-    <li class="news-item"><span class="badge-accent">Aug 2023</span><span>Start a new position as <strong>Senior Computer Vision Engineer</strong> at <em>Qualcomm Inc.</em></span></li>
+    <li class="news-item"><span class="badge-accent">Aug 2023</span><span>Started a new position as <strong>Senior Machine Learning Researcher</strong> at <em>Qualcomm Inc.</em></span></li>
     <li class="news-item"><span class="badge-accent">Jul 2023</span><span>Successfully defended my Ph.D. dissertation.</span></li>
     <li class="news-item"><span class="badge-accent">Jun 2023</span><span>Released the Pedestrian Situated Intent Dataset (<a href="https://github.com/PSI-Intention2022/PSI-Dataset">PSI 2.0</a>) and the upcoming <a href="https://github.com/PSI-Intention2022/PSI-Competition">IEEE ITSS Student Competition in Pedestrian and Driver Behavior Prediction</a> for automated driving.</span></li>
     <li class="news-item"><span class="badge-accent">Mar 2023</span><span>Our paper about few-shot domain adaptation is accepted by <strong>IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</strong>.</span></li>
@@ -80,7 +80,7 @@
         <div class="entry-card">
           <div class="entry-card__body">
             <div class="entry-card__title"><a href="https://www.qualcomm.com">Qualcomm Technologies, Inc.</a></div>
-            <div class="entry-card__sub">Computer Vision Engineer, Senior · Multimedia R&amp;D · San Diego, USA</div>
+            <div class="entry-card__sub">Senior Machine Learning Researcher · Multimedia R&amp;D · San Diego, USA</div>
             <div class="entry-card__date">Aug. 2023 – Present</div>
           </div>
           <img class="entry-card__logo" src="{{ '/img/logos/qualcomm_logo.jpg' | prepend: site.baseurl }}" alt="Qualcomm">
