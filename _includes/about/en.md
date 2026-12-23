@@ -48,6 +48,7 @@
     <li class="news-item"><span class="badge-accent">Oct 2026</span><span>Two new preprints on arXiv: <strong>Gamma</strong> (grounded multi-agent memory for manipulation) and <strong>Diffusion Meta-Prompting and Steering</strong>.</span></li>
     <li class="news-item"><span class="badge-accent">Sep 24, 2026</span><span><strong>PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions</strong> accepted by <strong>NeurIPS 2026</strong> (Datasets and Benchmarks Track).</span></li>
     <li class="news-item"><span class="badge-accent">Jun 17, 2026</span><span><strong>ForeSea</strong> (multi-modal forensic video search) accepted by <strong>ECCV 2026</strong>.</span></li>
+    <li class="news-item"><span class="badge-accent">Jun 2026</span><span>Co-hosted the <strong>9th ECV Workshop at CVPR 2026</strong>, honoring the winners of <a href="https://lpcv.ai"><strong>LPCVC 2026</strong></a> (222 teams across 39 countries, 1,122 submissions).</span></li>
     <li class="news-item"><span class="badge-accent">Nov 6, 2025</span><span><strong>VLMs Guided Interpretable Decision Making for Autonomous Driving</strong> accepted by <strong>WACV 2026</strong>.</span></li>
   </ul>
 </section>
